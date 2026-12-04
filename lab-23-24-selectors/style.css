@@ -1,0 +1,8 @@
+/* Name: Prabhav Mittal */
+body { font-family: Arial, sans-serif; color: #333; }     /* inherited by all children */
+p { color: gray; }                                        /* element selector */
+.highlight { color: blue; }                               /* class selector */
+#special { color: red; }                                  /* ID selector: highest specificity here */
+a[target="_blank"] { color: green; }                      /* attribute selector */
+.card p.highlight { font-weight: bold; }                  /* combined selector */
+#profile ul li { list-style: square; }                    /* descendant selector */

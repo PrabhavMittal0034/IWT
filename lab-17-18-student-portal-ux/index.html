@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!-- Name: Prabhav Mittal -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+  <main>
+    <section id="home">
+      <h1>Welcome to the Student Portal</h1>
+      <p>Access your courses and share feedback.</p>
+      <a class="btn" href="#courses">View Courses</a>
+    </section>
+    <section id="courses">
+      <h2>Courses</h2>
+      <ul>
+        <li>Structured Programming Concepts</li>
+        <li>Introduction to Web Technologies</li>
+      </ul>
+    </section>
+    <section id="feedback">
+      <h2>Feedback</h2>
+      <form id="form">
+        <label for="name">Name</label>
+        <input id="name" type="text" required>
+        <label for="msg">Message</label>
+        <textarea id="msg" rows="4" required></textarea>
+        <button class="btn" type="submit">Send</button>
+      </form>
+      <p id="status" role="status"></p>
+    </section>
+  </main>
+  <script>
+    document.getElementById("form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      document.getElementById("status").textContent = "Thank you! Your feedback was submitted.";
+      this.reset();
+    });
+  </script>
+</body>
+</html>

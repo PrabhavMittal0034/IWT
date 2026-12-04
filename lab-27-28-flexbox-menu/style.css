@@ -1,0 +1,4 @@
+/* Name: Prabhav Mittal */
+body { font-family: Arial, sans-serif; text-align: center; }
+.menu { display: flex; flex-direction: row; flex-wrap: wrap; justify-content: space-around; gap: 16px; padding: 16px; }
+.item { flex: 1 1 200px; max-width: 250px; padding: 16px; background: #ffe9b0; border-radius: 8px; }

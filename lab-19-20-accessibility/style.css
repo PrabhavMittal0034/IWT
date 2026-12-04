@@ -1,0 +1,9 @@
+/* Name: Prabhav Mittal */
+body { font-family: Arial, sans-serif; color: #111; background: #fff; line-height: 1.5; margin: 0; padding: 1rem; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 0; background: #000; color: #fff; padding: .5rem; }
+nav a { margin-right: 1rem; color: #0b3d91; }
+label { display: block; margin-top: .75rem; }
+input { padding: .4rem; }
+a:focus, input:focus, button:focus { outline: 3px solid #ff9800; outline-offset: 2px; }
+img { max-width: 100%; height: auto; }

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- Name: Prabhav Mittal -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <h1>Accessible Student Page</h1>
+    <nav aria-label="Main navigation">
+      <a href="#main">Home</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="main">
+    <h2>Campus</h2>
+    <img src="https://picsum.photos/400/200" alt="Students walking on the college campus" width="400" height="200">
+    <h2 id="contact">Contact Form</h2>
+    <form action="#">
+      <label for="name">Full name</label>
+      <input id="name" name="name" type="text" required aria-required="true">
+      <label for="email">Email address</label>
+      <input id="email" name="email" type="email" required aria-required="true">
+      <button type="submit">Send</button>
+    </form>
+  </main>
+</body>
+</html>
